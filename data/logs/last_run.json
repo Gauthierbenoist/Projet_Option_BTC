@@ -1,23 +1,23 @@
 {
   "success": true,
-  "finished_at_utc": "2026-11-29T07:29:51.493284+00:00",
+  "finished_at_utc": "2026-11-30T08:25:30.137617+00:00",
   "error": null,
   "report": {
-    "snapshot": "2026-11-29",
+    "snapshot": "2026-11-30",
     "steps": {
-      "fetch": "/home/runner/work/Projet_Option_BTC/Projet_Option_BTC/data/raw/2026-11-29/btc_options_2026-11-29.json",
-      "postgres": 735
+      "fetch": "/home/runner/work/Projet_Option_BTC/Projet_Option_BTC/data/raw/2026-11-30/btc_options_2026-11-30.json",
+      "postgres": 728
     },
     "clean_stats": {
-      "initial": 956,
+      "initial": 912,
       "dropped_nan_required": 0,
-      "dropped_expired_or_near": 50,
-      "dropped_illiquid_oi": 148,
+      "dropped_expired_or_near": 0,
+      "dropped_illiquid_oi": 154,
       "dropped_bid_ask_incoherent": 0,
-      "dropped_wide_spread": 23,
+      "dropped_wide_spread": 30,
       "dropped_iv_aberrant": 0,
-      "final": 735
+      "final": 728
     },
-    "rows": 735
+    "rows": 728
   }
 }
