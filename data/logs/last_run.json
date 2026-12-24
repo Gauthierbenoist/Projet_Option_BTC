@@ -1,23 +1,23 @@
 {
   "success": true,
-  "finished_at_utc": "2026-12-23T06:03:27.919739+00:00",
+  "finished_at_utc": "2026-12-24T06:06:48.124833+00:00",
   "error": null,
   "report": {
-    "snapshot": "2026-12-23",
+    "snapshot": "2026-12-24",
     "steps": {
-      "fetch": "/home/runner/work/Projet_Option_BTC/Projet_Option_BTC/data/raw/2026-12-23/btc_options_2026-12-23.json",
-      "postgres": 840
+      "fetch": "/home/runner/work/Projet_Option_BTC/Projet_Option_BTC/data/raw/2026-12-24/btc_options_2026-12-24.json",
+      "postgres": "failed: connection to server at \"ep-super-band-abmxf1yd-pooler.eu-west-2.aws.neon.tech\" (13.43.29.36), port 5432 failed: ERROR:  Couldn't connect to compute node\n"
     },
     "clean_stats": {
-      "initial": 986,
+      "initial": 984,
       "dropped_nan_required": 0,
-      "dropped_expired_or_near": 36,
-      "dropped_illiquid_oi": 100,
+      "dropped_expired_or_near": 38,
+      "dropped_illiquid_oi": 86,
       "dropped_bid_ask_incoherent": 0,
-      "dropped_wide_spread": 10,
+      "dropped_wide_spread": 16,
       "dropped_iv_aberrant": 0,
-      "final": 840
+      "final": 844
     },
-    "rows": 840
+    "rows": 844
   }
 }
